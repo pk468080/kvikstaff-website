@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="/assets/logo.png" />
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YE7T5D6L7X"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-YE7T5D6L7X');
+    </script>
+    <script>
+/* KvikStaff GA4 conversion tracking: real clicks only, no page-load conversion events. */
+document.addEventListener('DOMContentLoaded', function () {
+  if (typeof gtag !== 'function') return;
+  function ctaLocation(el) {
+    var n = el.closest('header, footer, nav');
+    if (n) return n.tagName.toLowerCase();
+    var s = el.closest('section');
+    return (s && s.id) ? s.id : 'body';
+  }
+  document.querySelectorAll('a[href*="wa.me"]').forEach(function (el) {
+    el.addEventListener('click', function () {
+      var service = '';
+      try {
+        var u = new URL(el.href);
+        var txt = u.searchParams.get('text') || '';
+        if (txt) service = txt.replace(/^Hi KvikStaff,\s*/i, '').slice(0, 100);
+      } catch (e) {}
+      gtag('event', 'whatsapp_click', {
+        link_text: el.textContent.trim().slice(0, 80),
+        cta_location: ctaLocation(el),
+        service_type: service
+      });
+    });
+  });
+  document.querySelectorAll('a[href*="worker-app.html"], a[href*="worker-onboarding.html"]').forEach(function (el) {
+    el.addEventListener('click', function () {
+      gtag('event', 'worker_registration_click', {
+        link_text: el.textContent.trim().slice(0, 80),
+        cta_location: ctaLocation(el)
+      });
+    });
+  });
+  document.querySelectorAll('a[href$="#contact"], a[href="/#contact"]').forEach(function (el) {
+    el.addEventListener('click', function () {
+      gtag('event', 'contact_click', { link_text: el.textContent.trim().slice(0, 80), cta_location: ctaLocation(el) });
+    });
+  });
+  var staffMinus = document.getElementById('staffMinus');
+  var staffPlus = document.getElementById('staffPlus');
+  var hoursRange = document.getElementById('hoursRange');
+  function pricingEvent() {
+    var workers = document.getElementById('staffOut');
+    var hours = document.getElementById('hoursOut');
+    gtag('event', 'pricing_interaction', {
+      workers: workers ? workers.textContent.trim() : '',
+      hours: hours ? hours.textContent.trim() : (hoursRange ? hoursRange.value : '')
+    });
+  }
+  if (staffMinus) staffMinus.addEventListener('click', pricingEvent);
+  if (staffPlus) staffPlus.addEventListener('click', pricingEvent);
+  if (hoursRange) hoursRange.addEventListener('change', pricingEvent);
+});
+</script>
+
+    <title>Manpower Services in Sector 18, Noida | Hire Staff by the Hour — KvikStaff</title>
+    <meta name="description" content="Manpower services in Sector 18 & Film City (Sector 16A), Noida — hire ID-verified office boys, pantry boys, housekeeping staff, waiters & more by the hour. Same-day staff from ₹140/hr + 18% GST, 1-hour minimum, no monthly contract." />
+    <link rel="canonical" href="https://www.kvikstaff.in/locations/noida-sector-18.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="KvikStaff" />
+    <meta property="og:title" content="Manpower Services in Sector 18, Noida — KvikStaff" />
+    <meta property="og:description" content="Hire verified staff by the hour in Sector 18 & Film City, Noida — office boys, pantry boys, housekeeping, waiters, event staff & more. From ₹140/hr + 18% GST, minimum 1 hour, no monthly contract." />
+    <meta property="og:url" content="https://www.kvikstaff.in/locations/noida-sector-18.html" />
+    <meta property="og:image" content="https://www.kvikstaff.in/assets/logo.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Manpower Services in Sector 18, Noida — KvikStaff" />
+    <meta name="twitter:description" content="Hire verified staff by the hour in Sector 18 & Film City, Noida — office boys, pantry boys, housekeeping, waiters, event staff & more. From ₹140/hr + 18% GST, minimum 1 hour, no monthly contract." />
+    <meta name="twitter:image" content="https://www.kvikstaff.in/assets/logo.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+
+    <style>
+      :root {
+        color-scheme: light;
+        /* KvikStaff palette — same as the home page / customer app */
+        --bg: #f5fafd;
+        --surface: #ffffff;
+        --surface-2: #eaf4fb;
+        --ink: #0a3972;
+        --ink-soft: #61798a;
+        --ink-mute: #98a2b3;
+        --line: #dceaf2;
+        --accent: #0784fb;
+        --accent-soft: #e3f1fe;
+        --teal: #78e2e0;
+        --band: #0a3972;
+        --band-ink: #ffffff;
+        --band-soft: #b4cfe6;
+        --wa: #16a34a;
+        --no: #c2410c;
+        --no-soft: #fdf0e9;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Public Sans", system-ui, -apple-system, sans-serif;
+        font-size: 17px;
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+      }
+      img { max-width: 100%; }
+      .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+      h1, h2, h3 { font-family: "Archivo", "Public Sans", sans-serif; line-height: 1.12; margin: 0; letter-spacing: -0.01em; }
+      h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 900; }
+      h2 { font-size: clamp(1.6rem, 3.4vw, 2.2rem); font-weight: 800; }
+      p { margin: 0; }
+      a { color: var(--accent); }
+
+      /* ---------- Buttons ---------- */
+      .btn {
+        display: inline-flex; align-items: center; gap: 9px;
+        font-weight: 700; font-size: 1rem; text-decoration: none;
+        padding: 14px 24px; border-radius: 999px;
+        border: 1px solid transparent; cursor: pointer; white-space: nowrap;
+        transition: filter 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+      }
+      .btn:hover { filter: brightness(1.07); }
+      .btn-wa { background: var(--wa); color: #fff; }
+      .btn-sm { padding: 10px 18px; font-size: 0.93rem; }
+      .btn-lg { padding: 16px 30px; font-size: 1.05rem; }
+
+      /* ---------- Header ---------- */
+      header.site {
+        position: sticky; top: 0; z-index: 50;
+        background: #0a3972;
+        color: #ffffff;
+        box-shadow: 0 1px 0 rgba(10, 57, 114, 0.25);
+      }
+      .nav { display: flex; align-items: center; gap: 22px; padding: 12px 0; }
+      .brand { display: inline-flex; flex: none; }
+      .brand-logo { height: 50px; width: auto; border-radius: 8px; display: block;; background: #ffffff; padding: 4px 8px; box-sizing: border-box }
+      .nav-links { display: flex; align-items: center; gap: 16px; margin-left: auto; flex-wrap: nowrap; }
+      .nav-links a {
+        text-decoration: none; font-weight: 600; font-size: 0.88rem; color: #ffffff; white-space: nowrap;
+        padding-bottom: 3px; border-bottom: 2px solid transparent;
+      }
+      .nav-links a:hover { border-bottom-color: rgba(255, 255, 255, 0.5); }
+      .nav-links a[aria-current="page"] { border-bottom-color: var(--teal); color: #ffffff; }
+      .nav-item { position: relative; }
+      .nav-drop-btn {
+        background: none; border: none; cursor: pointer; font: inherit;
+        font-weight: 600; font-size: 0.88rem; color: #ffffff; white-space: nowrap;
+        display: inline-flex; align-items: center; gap: 6px; padding: 0 0 3px;
+        border-bottom: 2px solid transparent;
+      }
+      .nav-drop-btn:hover, .nav-item.open .nav-drop-btn { border-bottom-color: rgba(255, 255, 255, 0.5); }
+      .nav-drop-btn .chev { transition: transform 0.15s ease; }
+      .nav-item:hover .nav-drop-btn .chev, .nav-item.open .nav-drop-btn .chev { transform: rotate(180deg); }
+      .dropdown {
+        position: absolute; top: calc(100% + 8px); left: 50%; transform: translateX(-50%);
+        background: #ffffff; border-radius: 14px; box-shadow: 0 14px 34px rgba(6, 34, 66, 0.28);
+        padding: 8px; min-width: 232px; display: none; z-index: 60;
+      }
+      .dropdown::before { content: ""; position: absolute; top: -10px; left: 0; right: 0; height: 10px; }
+      .nav-item:hover .dropdown, .nav-item.open .dropdown, .nav-item:focus-within .dropdown { display: block; }
+      .nav-links .dropdown a {
+        display: block; color: var(--ink); font-size: 0.92rem; font-weight: 600;
+        padding: 9px 12px; border-radius: 9px; border-bottom: none;
+      }
+      .nav-links .dropdown a:hover { background: var(--surface-2); border-bottom: none; }
+      .nav-links .dropdown a[aria-current="page"] { background: var(--accent-soft); color: var(--accent); border-bottom: none; }
+      .nav-cta { flex: none; }
+      .menu-btn {
+        display: none; margin-left: auto; flex: none;
+        background: transparent; border: 1px solid rgba(255, 255, 255, 0.35);
+        color: #fff; border-radius: 10px; padding: 8px 10px; cursor: pointer;
+      }
+      .mobile-menu { display: none; border-top: 1px solid rgba(255, 255, 255, 0.15); padding: 10px 20px 16px; }
+      .mobile-menu.open { display: block; }
+      .mobile-menu a {
+        display: block; color: #fff; text-decoration: none; font-weight: 600;
+        padding: 10px 2px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      .mobile-menu a:last-child { border-bottom: none; }
+      .mobile-menu a[aria-current="page"] { color: var(--teal); }
+      .mobile-services-btn {
+        display: flex; width: 100%; align-items: center; justify-content: space-between;
+        background: none; border: none; cursor: pointer; font: inherit;
+        color: #fff; font-weight: 600; padding: 10px 2px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      .mobile-services-btn .chev { transition: transform 0.15s ease; }
+      .mobile-services-btn[aria-expanded="true"] .chev { transform: rotate(180deg); }
+      .mobile-sub { display: none; }
+      .mobile-sub.open { display: block; }
+      .mobile-sub a { padding-left: 18px; font-weight: 500; }
+
+      /* ---------- Breadcrumb ---------- */
+      .crumbs { padding: 18px 0 0; font-size: 0.9rem; color: var(--ink-soft); }
+      .crumbs a { color: var(--ink-soft); text-decoration: none; }
+      .crumbs a:hover { color: var(--accent); text-decoration: underline; }
+      .crumbs .sep { margin: 0 7px; color: var(--ink-mute); }
+      .crumbs .here { color: var(--ink); font-weight: 600; }
+
+      /* ---------- Hero ---------- */
+      .hero { padding: 30px 0 8px; }
+      .hero-grid { display: grid; grid-template-columns: 1.02fr 0.98fr; gap: 44px; align-items: center; }
+      .hero .lede { margin-top: 16px; font-size: 1.13rem; color: var(--ink-soft); max-width: 34rem; }
+      .launch-tag {
+        display: inline-block; font-weight: 700; font-size: 0.85rem;
+        color: var(--accent); background: var(--accent-soft);
+        padding: 6px 13px; border-radius: 999px; margin-bottom: 20px;
+      }
+      .price-line {
+        margin-top: 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px;
+        font-weight: 700; font-size: 1rem;
+      }
+      .price-line .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--teal); flex: none; }
+      .price-line .price { color: var(--accent); }
+      .hero-cta { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+      .hero-note { font-size: 0.92rem; color: var(--ink-soft); }
+      .hero-photo { margin: 0; }
+      .hero-photo img {
+        width: 100%; height: 100%; min-height: 320px; object-fit: cover; display: block;
+        border-radius: 20px; border: 1px solid var(--line);
+      }
+
+      /* ---------- Sections ---------- */
+      section.block { padding: 44px 0 0; }
+      .section-head { max-width: 44rem; }
+      .section-head p { margin-top: 10px; color: var(--ink-soft); }
+
+      .about-card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+        padding: 26px 28px; margin-top: 20px; max-width: 56rem;
+        font-size: 1.05rem;
+      }
+      .about-card p + p { margin-top: 10px; }
+
+      .split { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 22px; }
+      .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 24px 26px; }
+      .panel h3 { font-size: 1.15rem; font-weight: 800; margin-bottom: 16px; }
+      .tick-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+      .tick-list li { display: flex; gap: 11px; align-items: flex-start; }
+      .tick {
+        flex: none; width: 24px; height: 24px; border-radius: 50%;
+        background: var(--accent-soft); color: var(--accent);
+        display: inline-flex; align-items: center; justify-content: center; margin-top: 1px;
+      }
+      .cross {
+        flex: none; width: 24px; height: 24px; border-radius: 50%;
+        background: var(--no-soft); color: var(--no);
+        display: inline-flex; align-items: center; justify-content: center; margin-top: 1px;
+      }
+      .tick-list .sub { color: var(--ink-soft); font-size: 0.94rem; }
+      .who-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+      .who-list li {
+        background: var(--surface-2); border: 1px solid var(--line); border-radius: 999px;
+        padding: 8px 16px; font-weight: 600; font-size: 0.95rem;
+      }
+
+      /* ---------- Booking strip ---------- */
+      .band {
+        margin-top: 52px; background: var(--band); color: var(--band-ink);
+        border-radius: 22px; padding: 36px 38px;
+      }
+      .band h2 { color: #fff; }
+      .band .sub { color: var(--band-soft); margin-top: 8px; }
+      .ways { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; margin-top: 28px; }
+      .way .n {
+        width: 38px; height: 38px; border-radius: 50%;
+        border: 2px solid var(--teal); color: var(--teal);
+        font-family: "Archivo", sans-serif; font-weight: 800; font-size: 1rem;
+        display: flex; align-items: center; justify-content: center; margin-bottom: 12px;
+      }
+      .way h3 { font-size: 1.12rem; font-weight: 800; color: #fff; margin-bottom: 6px; }
+      .way p { color: var(--band-soft); font-size: 0.97rem; }
+
+      /* ---------- Other services ---------- */
+      .svc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 22px; }
+      .svc {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+        padding: 20px 22px; text-decoration: none; color: var(--ink);
+        display: flex; flex-direction: column; gap: 6px;
+        transition: border-color 0.15s ease;
+      }
+      .svc:hover { border-color: var(--accent); }
+      .svc h3 { font-size: 1.08rem; font-weight: 800; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+      .svc h3 .arrow { color: var(--accent); font-family: "Public Sans", sans-serif; font-weight: 700; }
+      .svc p { color: var(--ink-soft); font-size: 0.95rem; }
+
+      /* ---------- FAQ ---------- */
+      .faq-list { margin-top: 22px; display: grid; gap: 12px; max-width: 56rem; }
+      details.faq {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+        padding: 4px 22px;
+      }
+      details.faq summary {
+        cursor: pointer; font-family: "Archivo", sans-serif; font-weight: 700; font-size: 1.03rem;
+        padding: 14px 0; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 14px;
+      }
+      details.faq summary::-webkit-details-marker { display: none; }
+      details.faq summary::after { content: "+"; color: var(--accent); font-size: 1.4rem; font-weight: 700; line-height: 1; }
+      details.faq[open ] summary::after { content: "–"; }
+      details.faq p { padding: 0 0 16px; color: var(--ink-soft); }
+
+      /* ---------- Final CTA ---------- */
+      .cta-band {
+        margin-top: 56px; background: var(--band); color: #fff; border-radius: 22px;
+        padding: 42px 38px; display: flex; flex-wrap: wrap; align-items: center;
+        justify-content: space-between; gap: 22px;
+      }
+      .cta-band h2 { color: #fff; }
+      .cta-band p { color: var(--band-soft); margin-top: 8px; max-width: 32rem; }
+
+      /* ---------- Footer ---------- */
+      footer.site { border-top: 1px solid var(--line); padding: 52px 0 34px; margin-top: 84px; background: var(--surface); }
+      .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 36px; }
+      .footer-logo { height: 62px; width: auto; border-radius: 8px; display: block; }
+      .footer-grid .blurb { color: var(--ink-soft); margin-top: 12px; font-size: 0.96rem; max-width: 20rem; }
+      .footer-grid .tagline {
+        margin-top: 12px; font-family: "Archivo", sans-serif; font-weight: 700;
+        font-size: 0.8rem; letter-spacing: 0.22em; color: var(--ink);
+      }
+      .footer-grid h4 { font-family: "Archivo", sans-serif; font-size: 0.95rem; margin: 0 0 14px; }
+      .footer-grid ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
+      .footer-grid ul a { color: var(--ink-soft); text-decoration: none; font-size: 0.95rem; }
+      .footer-grid ul a:hover { color: var(--accent); }
+      .footer-grid ul a[aria-current="page"] { color: var(--ink); font-weight: 700; }
+      .footer-wa { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); font-weight: 700; text-decoration: none; margin-top: 14px; }
+      .footer-wa:hover { color: var(--wa); }
+      .footer-bottom {
+        margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line);
+        display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between;
+        color: var(--ink-mute); font-size: 0.88rem;
+      }
+
+      /* ---------- Responsive ---------- */
+      @media (max-width: 1180px) {
+        .nav-links, .nav .nav-cta { display: none; }
+        .menu-btn { display: inline-flex; }
+      }
+      @media (max-width: 860px) {
+        .hero-grid { grid-template-columns: 1fr; gap: 26px; }
+        .hero-photo img { min-height: 0; aspect-ratio: 16 / 10; }
+        .split { grid-template-columns: 1fr; }
+        .ways { grid-template-columns: 1fr; gap: 22px; }
+        .svc-grid { grid-template-columns: 1fr 1fr; }
+        .band, .cta-band { padding: 28px 22px; }
+        .footer-grid { grid-template-columns: 1fr 1fr; }
+      }
+      @media (max-width: 540px) {
+        .svc-grid { grid-template-columns: 1fr; }
+        .footer-grid { grid-template-columns: 1fr; }
+        .brand-logo { height: 42px; }
+        body { font-size: 16px; }
+      }
+    </style>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "EmploymentAgency",
+          "name": "KvikStaff",
+          "url": "https://www.kvikstaff.in/",
+          "telephone": "+91-97590-49639",
+          "areaServed": [
+            {
+              "@type": "Place",
+              "name": "Sector 18, Noida"
+            },
+            {
+              "@type": "Place",
+              "name": "Sector 16A Film City, Noida"
+            },
+            {
+              "@type": "City",
+              "name": "Noida"
+            }
+          ]
+        },
+        {
+          "@type": "Service",
+          "name": "Manpower services in Sector 18, Noida",
+          "serviceType": "Manpower supply and temporary staffing service",
+          "description": "Manpower services in Sector 18 & Film City (Sector 16A), Noida — hire ID-verified office boys, pantry boys, housekeeping staff, waiters & more by the hour. Same-day staff from ₹140/hr + 18% GST, 1-hour minimum, no monthly contract.",
+          "url": "https://www.kvikstaff.in/locations/noida-sector-18.html",
+          "provider": {
+            "@type": "Organization",
+            "name": "KvikStaff",
+            "url": "https://www.kvikstaff.in/",
+            "logo": "https://www.kvikstaff.in/assets/logo.png",
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+91-97590-49639",
+              "contactType": "sales",
+              "areaServed": {"@type": "City", "name": "Noida"},
+              "availableLanguage": [
+                "en",
+                "hi"
+              ]
+            }
+          },
+          "areaServed": {"@type": "Place", "name": "Sector 18, Noida"},
+          "offers": {
+            "@type": "Offer",
+            "price": "140",
+            "priceCurrency": "INR",
+            "description": "Starting price per worker per hour. 1-hour minimum."
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.kvikstaff.in/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://www.kvikstaff.in/locations/noida-sector-18.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Noida – Sector 18",
+              "item": "https://www.kvikstaff.in/locations/noida-sector-18.html"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How quickly can I get staff at my office in Sector 18, Noida?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "With an Instant booking, a verified worker in the the Sector 18 / Film City area can reach you in about 20 minutes when one is available. For later today or any future date, book a scheduled slot and your worker is confirmed only once a nearby verified worker accepts the booking — offers go out shortly before the shift, and if no worker accepts you get a full refund."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I hire an office boy or pantry boy in Noida for just a few hours or one day?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — that is exactly what KvikStaff is for. The minimum booking is just 1 hour. Unlike manpower agencies in Noida that ask for monthly contracts of ₹15,000 or more per worker, you book only the hours you need, with no long-term commitment."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does it cost to hire temporary staff in Noida?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Bookings start from ₹140 per worker per hour + 18% GST, and you see the full price, including GST, before you confirm — no hidden charges and no extra fee on top — the shown price already includes our 20% platform share; 18% GST is added separately."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "My regular office boy or housekeeping staff is on leave. Can I get a same-day replacement?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Book an instant or same-day scheduled booking and a verified backup worker covers the shift — cleaning done, tea and coffee served, guests looked after. If the leave runs longer, set a recurring booking for the same days until they are back."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you provide waiters and event staff for corporate events in Noida?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Book waiters, hosts, ushers, registration-desk and floor staff for corporate events, office parties, exhibitions and weddings across Noida — for a few hours or a full day, including large teams."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are the workers verified?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Every worker is ID-verified by KvikStaff before their first shift. You see the full price before you book, pay in the app, and our team is reachable on WhatsApp if anything changes on the day."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <header class="site" id="siteHeader">
+      <div class="wrap">
+        <nav class="nav" aria-label="Main">
+          <a class="brand" href="/" aria-label="KvikStaff — home">
+            <img class="brand-logo" src="/assets/logo.png" alt="KvikStaff logo" width="1138" height="430" />
+          </a>
+          <div class="nav-links">
+            <a href="/">Home</a>
+            <div class="nav-item" id="servicesItem">
+              <button class="nav-drop-btn" id="servicesBtn" aria-haspopup="true" aria-expanded="false" aria-controls="servicesMenu">
+                Services
+                <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <div class="dropdown" id="servicesMenu">
+                <a href="/services/event-staff.html">Event Staff</a>
+                <a href="/services/waiters.html">Waiters</a>
+                <a href="/services/pantry-boys.html">Pantry Boys</a>
+                <a href="/services/office-boys.html">Office Boys</a>
+                <a href="/services/housekeeping.html">Housekeeping</a>
+                <a href="/services/delivery-runners.html">Delivery Runners</a>
+                <a href="/services/warehouse-packers.html">Warehouse Packers</a>
+              </div>
+            </div>
+          </div>
+            <div class="nav-item" id="locationsItem">
+              <button class="nav-drop-btn" id="locationsBtn" aria-haspopup="true" aria-expanded="false" aria-controls="locationsMenu">
+                Locations
+                <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <div class="dropdown" id="locationsMenu">
+                <a href="/locations/gurgaon-udyog-vihar.html" aria-current="page">Noida – Sector 18</a>
+              </div>
+            </div>
+          <a class="btn btn-wa btn-sm nav-cta" href="https://wa.me/919759049639" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.73-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
+            WhatsApp us
+          </a>
+          <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </nav>
+      </div>
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="/">Home</a>
+        <button class="mobile-services-btn" id="mobileServicesBtn" aria-expanded="false" aria-controls="mobileServicesList">
+          Services
+          <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="mobile-sub" id="mobileServicesList">
+          <a href="/services/event-staff.html">Event Staff</a>
+          <a href="/services/waiters.html">Waiters</a>
+          <a href="/services/pantry-boys.html">Pantry Boys</a>
+          <a href="/services/office-boys.html">Office Boys</a>
+          <a href="/services/housekeeping.html">Housekeeping</a>
+          <a href="/services/delivery-runners.html">Delivery Runners</a>
+          <a href="/services/warehouse-packers.html">Warehouse Packers</a>
+        </div>
+        <a href="https://wa.me/919759049639" target="_blank" rel="noopener">WhatsApp us</a>
+      </div>
+    </header>
+
+    <main>
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a><span class="sep" aria-hidden="true">/</span><a href="/locations/gurgaon-udyog-vihar.html">Locations</a><span class="sep" aria-hidden="true">/</span><span class="here" aria-current="page">Noida – Sector 18</span>
+        </nav>
+
+        <!-- HERO -->
+        <section class="hero">
+          <div class="hero-grid">
+            <div>
+              <span class="launch-tag">KvikStaff is coming to Sector 18, Noida</span>
+              <h1>Manpower Services in Sector 18, Noida — Verified Staff by the Hour</h1>
+              <p class="lede">KvikStaff is the manpower service built for Noida's commercial centre — hire office boys, pantry boys, housekeeping staff, waiters and more by the hour. No monthly contract, no agency retainer.</p>
+              <p class="price-line">
+                <span class="price">From ₹140/hr + 18% GST</span>
+                <span class="dot" aria-hidden="true"></span><span>Minimum 1 hour</span>
+                <span class="dot" aria-hidden="true"></span><span>Verified workers</span>
+              </p>
+              <div class="hero-cta">
+                <a class="btn btn-wa btn-lg" href="https://wa.me/919759049639?text=Hi%20KvikStaff%2C%20I%20need%20staff%20in%20Sector%2018%2C%20Noida" target="_blank" rel="noopener">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.73-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
+                  Book Staff on WhatsApp
+                </a>
+                <span class="hero-note">Tell us the role, date and hours — we confirm availability right away.</span>
+              </div>
+            </div>
+            <figure class="hero-photo">
+              <img src="/assets/photos/a-verified-kvikstaff-waiter-serving-guests-at-a-corporate-ev.webp" alt="A verified KvikStaff waiter serving guests at a corporate event in Noida" width="1100" height="710" />
+            </figure>
+          </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="block" aria-labelledby="about-h">
+          <div class="section-head">
+            <h2 id="about-h">Manpower services in Noida, built for Sector 18&rsquo;s offices</h2>
+          </div>
+          <div class="about-card">
+            <p>KvikStaff supplies temporary and on-demand staff to offices, restaurants, hotels, warehouses and events across Sector 18, Film City (Sector 16A), DLF Mall of India and nearby central Noida areas. Every worker is ID-verified, bookings start from ₹140/hr + 18% GST with a 1-hour minimum, and an instant booking in a covered area can reach you in about 20 minutes.</p>
+            <p>Traditional manpower agencies in Noida quote ₹15,000–₹25,000 per worker, per month — and lock you into long contracts. KvikStaff works differently: book an office boy for a day, a pantry boy for a week, or a full event team for one evening, and pay only for the hours you use.</p>
+          </div>
+        </section>
+
+        <!-- INCLUDED / FOR / NOT FOR -->
+        <section class="block" aria-labelledby="included-h">
+          <div class="split">
+            <div class="panel">
+              <h3 id="included-h">What&rsquo;s included</h3>
+              <ul class="tick-list">
+                <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span><span>ID-verified workers, checked before their first shift</span></li>
+                <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span><span>Full price shown before you book — no hidden charges</span></li>
+                <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span><span>Instant, scheduled and recurring bookings</span></li>
+                <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span><span>Pay in the app when you book</span></li>
+                <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span><span>Support on WhatsApp if anything changes on the day</span></li>
+                <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span><span>Workers keep 80% of every booking — fair pay, better staff</span></li>
+              </ul>
+            </div>
+            <div>
+              <div class="panel">
+                <h3>What it&rsquo;s for</h3>
+                <ul class="who-list">
+                  <li>Corporate offices & IT parks</li>
+                  <li>Co-working spaces</li>
+                  <li>Restaurants & cafes</li>
+                  <li>Hotels & banquet halls</li>
+                  <li>Warehouses & fulfilment centres</li>
+                  <li>Corporate events & exhibitions</li>
+                </ul>
+              </div>
+              <div class="panel" style="margin-top:22px;">
+                <h3>What it&rsquo;s not for</h3>
+                <ul class="tick-list">
+                  <li><span class="cross"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></span><span>Permanent full-time hiring — for monthly contracts, use a traditional agency</span></li>
+                  <li><span class="cross"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></span><span>Security guard services</span></li>
+                  <li><span class="cross"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></span><span>Staff for homes — maids, cooks and drivers (KvikStaff serves businesses)</span></li>
+                  <li><span class="cross"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></span><span>Skilled trades — electricians, plumbers and technicians</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- HOW BOOKING WORKS -->
+        <section class="band" aria-labelledby="ways-h">
+          <h2 id="ways-h">3 ways to book staff in Noida</h2>
+          <p class="sub">Pick the way that fits your need — all bookings are by the hour, minimum 1 hour.</p>
+          <div class="ways">
+            <div class="way">
+              <div class="n" aria-hidden="true">1</div>
+              <h3>Instant</h3>
+              <p>Need someone right now? A nearby verified worker can reach your office in Sector 18 or Film City in about 20 minutes, when one is available.</p>
+            </div>
+            <div class="way">
+              <div class="n" aria-hidden="true">2</div>
+              <h3>Scheduled</h3>
+              <p>Know your busy day in advance? Book a date and time ahead — for tomorrow, next week, or a full event day.</p>
+            </div>
+            <div class="way">
+              <div class="n" aria-hidden="true">3</div>
+              <h3>Recurring</h3>
+              <p>Same days every week — like a pantry boy every weekday, or housekeeping every Monday. Book once and it is covered.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- OTHER SERVICES -->
+        <section class="block" aria-labelledby="other-h">
+          <div class="section-head">
+            <h2 id="other-h">Staff you can hire in Sector 18 & Film City, Noida</h2>
+            <p>Every KvikStaff role is available in this area — office support, pantry, cleaning, events, deliveries and warehouse work, all booked by the hour.</p>
+          </div>
+          <div class="svc-grid">
+            <a class="svc" href="/services/waiters.html">
+              <h3>Waiters <span class="arrow" aria-hidden="true">&rarr;</span></h3>
+              <p>Trained serving staff for restaurants, banquets and corporate events.</p>
+            </a>
+            <a class="svc" href="/services/event-staff.html">
+              <h3>Event Staff <span class="arrow" aria-hidden="true">&rarr;</span></h3>
+              <p>Extra hands for events, exhibitions and functions.</p>
+            </a>
+            <a class="svc" href="/services/pantry-boys.html">
+              <h3>Pantry Boys <span class="arrow" aria-hidden="true">&rarr;</span></h3>
+              <p>Tea, coffee and pantry service for your office.</p>
+            </a>
+            <a class="svc" href="/services/office-boys.html">
+              <h3>Office Boys <span class="arrow" aria-hidden="true">&rarr;</span></h3>
+              <p>Office support, errands and serving guests.</p>
+            </a>
+            <a class="svc" href="/services/housekeeping.html">
+              <h3>Housekeeping <span class="arrow" aria-hidden="true">&rarr;</span></h3>
+              <p>Cleaning staff for offices, hotels and venues.</p>
+            </a>
+            <a class="svc" href="/services/delivery-runners.html">
+              <h3>Delivery Runners <span class="arrow" aria-hidden="true">&rarr;</span></h3>
+              <p>Local deliveries and on-foot errands, done fast.</p>
+            </a>
+            <a class="svc" href="/services/warehouse-packers.html">
+              <h3>Warehouse Packers <span class="arrow" aria-hidden="true">&rarr;</span></h3>
+              <p>Packing, sorting and loading help for busy days.</p>
+            </a>
+          </div>
+        </section>
+
+
+        <!-- AREAS -->
+        <section class="block" aria-labelledby="areas-h">
+          <div class="section-head">
+            <h2 id="areas-h">Areas we cover near Sector 18</h2>
+            <p>Our Noida launch zone in central Noida covers Sector 18 and Film City — Noida's main commercial centre, on the Delhi Metro Blue Line.</p>
+          </div>
+          <div class="split">
+            <div class="panel">
+              <h3>Instant zone — about 20 minutes</h3>
+              <ul class="who-list">
+                <li>Sector 18</li>
+                <li>Sector 16A Film City</li>
+                <li>Sector 16</li>
+                <li>Sector 16B</li>
+                <li>Sector 19</li>
+                <li>Sector 20</li>
+              </ul>
+            </div>
+            <div class="panel">
+              <h3>Also covered — scheduled bookings</h3>
+              <ul class="who-list">
+                <li>Sector 15</li>
+                <li>Sector 15A</li>
+                <li>Sector 27</li>
+                <li>Sector 26</li>
+                <li>Sector 29</li>
+                <li>Sector 30</li>
+              </ul>
+            </div>
+          </div>
+          <p style="margin-top:18px;">Also see: <a href="/locations/noida-sector-62.html">staff in Sector 62</a>, <a href="/locations/noida-sector-125.html">staff in Sector 125</a>, <a href="/locations/noida-sector-132.html">staff in Sector 132</a> and <a href="/locations/noida-sector-142.html">staff in Sector 142</a> — and <a href="/locations/gurgaon-udyog-vihar.html">our first launch in Udyog Vihar, Gurgaon</a>. Outside these areas? We are expanding area by area across Delhi NCR — message us on WhatsApp with your location and we will tell you right away whether we cover it.</p>
+        </section>
+
+        <!-- FOR WORKERS -->
+        <section class="band" aria-labelledby="workers-h">
+          <h2 id="workers-h">Work in Sector 18? Earn by the hour</h2>
+          <p class="sub">Live near Sector 18, Film City or central Noida? Join KvikStaff as a worker — get office, pantry, housekeeping and event bookings near you, choose your own hours, and keep 80% of every booking. No joining fee.</p>
+          <p><a class="btn btn-wa btn-lg" href="https://wa.me/919759049639?text=Hi%20KvikStaff%2C%20I%20want%20to%20join%20as%20a%20worker%20in%20Noida" target="_blank" rel="noopener">Join as a Worker on WhatsApp</a></p>
+        </section>
+
+        <!-- FAQ -->
+        <section class="block" aria-labelledby="faq-h">
+          <div class="section-head">
+            <h2 id="faq-h">Common questions — manpower services in Noida</h2>
+          </div>
+          <div class="faq-list">
+            <details class="faq">
+              <summary>How quickly can I get staff at my office in Sector 18, Noida?</summary>
+              <p>With an Instant booking, a verified worker in the the Sector 18 / Film City area can reach you in about 20 minutes when one is available. For later today or any future date, book a scheduled slot and your worker is confirmed only once a nearby verified worker accepts the booking — offers go out shortly before the shift, and if no worker accepts you get a full refund.</p>
+            </details>
+            <details class="faq">
+              <summary>Can I hire an office boy or pantry boy in Noida for just a few hours or one day?</summary>
+              <p>Yes — that is exactly what KvikStaff is for. The minimum booking is just 1 hour. Unlike manpower agencies in Noida that ask for monthly contracts of ₹15,000 or more per worker, you book only the hours you need, with no long-term commitment.</p>
+            </details>
+            <details class="faq">
+              <summary>How much does it cost to hire temporary staff in Noida?</summary>
+              <p>Bookings start from ₹140 per worker per hour + 18% GST, and you see the full price, including GST, before you confirm — no hidden charges and no extra fee on top — the shown price already includes our 20% platform share; 18% GST is added separately.</p>
+            </details>
+            <details class="faq">
+              <summary>My regular office boy or housekeeping staff is on leave. Can I get a same-day replacement?</summary>
+              <p>Yes. Book an instant or same-day scheduled booking and a verified backup worker covers the shift — cleaning done, tea and coffee served, guests looked after. If the leave runs longer, set a recurring booking for the same days until they are back.</p>
+            </details>
+            <details class="faq">
+              <summary>Do you provide waiters and event staff for corporate events in Noida?</summary>
+              <p>Yes. Book waiters, hosts, ushers, registration-desk and floor staff for corporate events, office parties, exhibitions and weddings across Noida — for a few hours or a full day, including large teams.</p>
+            </details>
+            <details class="faq">
+              <summary>Are the workers verified?</summary>
+              <p>Every worker is ID-verified by KvikStaff before their first shift. You see the full price before you book, pay in the app, and our team is reachable on WhatsApp if anything changes on the day.</p>
+            </details>
+            
+            
+          </div>
+        </section>
+
+        <!-- FINAL CTA -->
+        <section class="cta-band" aria-labelledby="cta-h">
+          <div>
+            <h2 id="cta-h">Need staff in Sector 18 today?</h2>
+            <p>Message us on WhatsApp with your location, the role and your hours — we will confirm verified staff for you.</p>
+          </div>
+          <a class="btn btn-wa btn-lg" href="https://wa.me/919759049639?text=Hi%20KvikStaff%2C%20I%20need%20staff%20in%20Sector%2018%2C%20Noida" target="_blank" rel="noopener">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.73-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
+            Book Staff on WhatsApp
+          </a>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/" aria-label="KvikStaff — home">
+              <img class="footer-logo" src="/assets/logo.png" alt="KvikStaff logo" width="1138" height="430" loading="lazy" />
+            </a>
+            <p class="blurb">On-demand staff for restaurants, events, offices and warehouses. Verified workers, booked by the hour.</p>
+            <p class="tagline">PEOPLE POWER PROGRESS</p>
+            <a class="footer-wa" href="https://wa.me/919759049639" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.73-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
+              WhatsApp +91 97590 49639
+            </a>
+          </div>
+          <div>
+            <h4>Services</h4>
+            <ul>
+              <li><a href="/services/waiters.html">Waiters</a></li>
+              <li><a href="/services/event-staff.html">Event Staff</a></li>
+              <li><a href="/services/pantry-boys.html">Pantry Boys</a></li>
+              <li><a href="/services/office-boys.html">Office Boys</a></li>
+              <li><a href="/services/housekeeping.html">Housekeeping</a></li>
+              <li><a href="/services/delivery-runners.html">Delivery Runners</a></li>
+              <li><a href="/services/warehouse-packers.html">Warehouse Packers</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Locations</h4>
+            <ul>
+              <li><a href="/locations/gurgaon-udyog-vihar.html" aria-current="page">Noida – Sector 18</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>KvikStaff</h4>
+            <ul>
+              <li><a href="/">Home</a></li>
+              <li><a href="/#how">How it works</a></li>
+              <li><a href="/#workers">For Workers</a></li>
+              <li><a href="/#pricing">Pricing</a></li>
+              <li><a href="/#faq">FAQ</a></li> <li><a href="/customer-app.html">Customer App</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; <span id="year">2026</span> KvikStaff. All rights reserved.</span>
+          <span>Staffing for businesses — booked by the hour, from ₹140/hr + 18% GST.</span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var btn = document.getElementById('menuBtn');
+        var menu = document.getElementById('mobileMenu');
+        if (btn && menu) {
+          btn.addEventListener('click', function () {
+            var open = menu.classList.toggle('open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+            btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+          });
+        }
+        var svcBtn = document.getElementById('servicesBtn');
+        var svcItem = document.getElementById('servicesItem');
+        if (svcBtn && svcItem) {
+          svcBtn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            var open = svcItem.classList.toggle('open');
+            svcBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          });
+          document.addEventListener('click', function (e) {
+            if (!svcItem.contains(e.target)) {
+              svcItem.classList.remove('open');
+              svcBtn.setAttribute('aria-expanded', 'false');
+            }
+          });
+          document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') {
+              svcItem.classList.remove('open');
+              svcBtn.setAttribute('aria-expanded', 'false');
+            }
+          });
+        }
+        var mSvcBtn = document.getElementById('mobileServicesBtn');
+        var mSvcList = document.getElementById('mobileServicesList');
+        if (mSvcBtn && mSvcList) {
+          mSvcBtn.addEventListener('click', function () {
+            var open = mSvcList.classList.toggle('open');
+            mSvcBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          });
+        }
+        var year = document.getElementById('year');
+        if (year) { year.textContent = String(new Date().getFullYear()); }
+      })();
+    </script>
+  <style>#locationsItem.open .dropdown{opacity:1 !important;visibility:visible !important;pointer-events:auto !important;}</style>
+  <script>(function(){var i=document.getElementById('locationsItem'),b=document.getElementById('locationsBtn');if(!i||!b)return;b.addEventListener('click',function(e){e.stopPropagation();var o=i.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});document.addEventListener('click',function(e){if(!i.contains(e.target)){i.classList.remove('open');b.setAttribute('aria-expanded','false');}});document.addEventListener('keydown',function(e){if(e.key==='Escape'){i.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();</script>
+  </body>
+</html>
